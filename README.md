@@ -1,7 +1,9 @@
 <div align="center">
-  <img src="assets/convo_buddy_logo.png" alt="ConvoBuddy Logo" width="120" height="120"/>
+  <img src="assets/convo_buddy_logo.png" alt="ConvoBuddy Logo" width="200" height="200"/>
+  <br/>
   <h1>🗣️ ConvoBuddy</h1>
-  <p><strong>Pratiquez vos conversations en français — Your AI-Powered French Conversation Partner</strong></p>
+  <h3><em>Pratiquez vos conversations en français</em></h3>
+  <p>Your AI-Powered French Conversation Partner</p>
 
   <a href="https://play.google.com/store/apps/details?id=com.convobuddy">
     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="100"/>
